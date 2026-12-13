@@ -1,7 +1,7 @@
 {
   "pluginId": "retrosanity",
   "repoVersion": "1",
-  "generatedAt": "2026-12-13T00:51:18.1551002Z",
+  "generatedAt": "2026-12-13T00:51:34.3890225Z",
   "games": [
     {
       "gameId": "resident-evil-hd-remaster",
@@ -230,7 +230,22 @@
         "patreon": null
       }
     ],
-    "resident-evil-0-hd-remaster": [],
+    "resident-evil-0-hd-remaster": [
+      {
+        "gameId": "resident-evil-0-hd-remaster",
+        "pluginId": "retrosanity",
+        "version": "0.46",
+        "channel": "stable",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/RetroSanity/accessibility-mods/releases/download/v0.46/Resident-Access-0-AMM-0.46.zip",
+        "sha256": "8ec73a1d807588d49b9521792cad836b36274eed36c41b9f86db4935fda666c7",
+        "changelogUrl": null,
+        "notes": "Resident-Access-0 0.46 for Accessibility Mod Manager. Built from RetroSanity/Resident-Access-0 v0.46.",
+        "compatibility": null,
+        "patreon": null
+      }
+    ],
     "dragon-quest-ix-pc-port": [],
     "pokemon-colosseum-pc-port": [],
     "snatcher-sega-cd": []
