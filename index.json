@@ -1,7 +1,7 @@
 {
   "pluginId": "retrosanity",
   "repoVersion": "1",
-  "generatedAt": "2026-12-13T00:52:10.954655Z",
+  "generatedAt": "2026-12-13T00:54:35.0974125Z",
   "games": [
     {
       "gameId": "resident-evil-hd-remaster",
@@ -262,7 +262,22 @@
         "patreon": null
       }
     ],
-    "pokemon-colosseum-pc-port": [],
+    "pokemon-colosseum-pc-port": [
+      {
+        "gameId": "pokemon-colosseum-pc-port",
+        "pluginId": "retrosanity",
+        "version": "0.53",
+        "channel": "stable",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/RetroSanity/accessibility-mods/releases/download/v0.53/Pokemon-Colosseum-GOD-Access-AMM-0.53.zip",
+        "sha256": "a193b3dd7bf97a59c3957cd1ed2ad948d944fa25848a50bc876186c37e186c3b",
+        "changelogUrl": null,
+        "notes": "Pokemon-Colosseum-GOD-Access 0.53 for Accessibility Mod Manager. Built from RetroSanity/Pokemon-Colosseum-GOD-Access v0.53.",
+        "compatibility": null,
+        "patreon": null
+      }
+    ],
     "snatcher-sega-cd": [
       {
         "gameId": "snatcher-sega-cd",
