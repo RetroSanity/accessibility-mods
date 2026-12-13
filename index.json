@@ -1,0 +1,163 @@
+{
+  "pluginId": "retrosanity",
+  "repoVersion": "1",
+  "generatedAt": "2026-12-13T00:35:51.8574549Z",
+  "games": [
+    {
+      "gameId": "resident-evil-hd-remaster",
+      "displayName": "Resident Evil HD Remaster",
+      "modName": "Resident Access HD",
+      "description": "Reads the whole game through your screen reader, lists everything in each room, walks you to anything with auto walk or a 3D beacon, and adds room descriptions and cutscene audio description.",
+      "steamAppId": "304240",
+      "linuxSteamAppId": null,
+      "exeName": "bhd.exe",
+      "linuxExeName": null,
+      "probeRules": [],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [],
+      "tags": [
+        "screen-reader",
+        "controller-support",
+        "audio-cues",
+        "completable"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": null,
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
+    },
+    {
+      "gameId": "resident-evil-0-hd-remaster",
+      "displayName": "Resident Evil 0 HD Remaster",
+      "modName": "Resident Access 0",
+      "description": "Reads the game through your screen reader, with a list of doors, items, puzzles and enemies in each room, auto walk, a 3D beacon and an aim beep. Covers the game up to the Factory so far.",
+      "steamAppId": "339340",
+      "linuxSteamAppId": null,
+      "exeName": "re0hd.exe",
+      "linuxExeName": null,
+      "probeRules": [],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [],
+      "tags": [
+        "screen-reader",
+        "controller-support",
+        "audio-cues"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": null,
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
+    },
+    {
+      "gameId": "dragon-quest-ix-pc-port",
+      "displayName": "Dragon Quest IX (DQIX Enhanced PC port)",
+      "modName": "Dragon Quest 9 Access",
+      "description": "Reads menus, dialogue, shops and battles through your screen reader, lists what is nearby, walks or sails you anywhere, and has a 3D beacon and a story guide. Needs your own DQIX Enhanced PC port.",
+      "steamAppId": null,
+      "linuxSteamAppId": null,
+      "exeName": "game\\dqix.exe",
+      "linuxExeName": null,
+      "probeRules": [
+        {
+          "type": "fileExists",
+          "relativePath": "BUILD.bat"
+        }
+      ],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [],
+      "tags": [
+        "screen-reader",
+        "controller-support",
+        "audio-cues",
+        "completable"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": null,
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
+    },
+    {
+      "gameId": "pokemon-colosseum-pc-port",
+      "displayName": "Pokemon Colosseum (PC port)",
+      "modName": "Pokemon Colosseum GOD Access",
+      "description": "Reads dialogue, menus and battles through your screen reader, lists people, items and doors nearby, walks you there or leads you with a 3D beacon, and describes story scenes and every area. Needs the PC port set up with the Colosseum Launcher.",
+      "steamAppId": null,
+      "linuxSteamAppId": null,
+      "exeName": "colosseum.exe",
+      "linuxExeName": null,
+      "probeRules": [],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [],
+      "tags": [
+        "screen-reader",
+        "controller-support",
+        "audio-cues",
+        "completable"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": null,
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
+    },
+    {
+      "gameId": "snatcher-sega-cd",
+      "displayName": "Snatcher (Sega CD, BizHawk)",
+      "modName": "Snatcher Access",
+      "description": "A BizHawk Lua script that reads every line, menu and option through your screen reader, and plays positional sounds for enemies in shooting scenes, with optional aim assist. Needs BizHawk and your own Snatcher (USA) disc image.",
+      "steamAppId": null,
+      "linuxSteamAppId": null,
+      "exeName": "EmuHawk.exe",
+      "linuxExeName": null,
+      "probeRules": [],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [],
+      "tags": [
+        "screen-reader",
+        "controller-support",
+        "audio-cues",
+        "completable"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": null,
+      "defaultPostInstall": null,
+      "defaultPostUninstall": null
+    }
+  ],
+  "releasesByGameId": {
+    "resident-evil-hd-remaster": [],
+    "resident-evil-0-hd-remaster": [],
+    "dragon-quest-ix-pc-port": [],
+    "pokemon-colosseum-pc-port": [],
+    "snatcher-sega-cd": []
+  },
+  "author": {
+    "displayName": "RetroSanity",
+    "bio": "Screen reader mods that make games fully playable for blind players.",
+    "websiteUrl": null,
+    "discordUrl": null,
+    "patreonUrl": null,
+    "gitHubUrl": "https://github.com/RetroSanity",
+    "donationUrl": null
+  },
+  "dependencyPresets": []
+}
