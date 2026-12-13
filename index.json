@@ -1,7 +1,7 @@
 {
   "pluginId": "retrosanity",
   "repoVersion": "1",
-  "generatedAt": "2026-12-13T00:35:51.8574549Z",
+  "generatedAt": "2026-12-13T00:51:18.1551002Z",
   "games": [
     {
       "gameId": "resident-evil-hd-remaster",
@@ -27,8 +27,28 @@
         "en"
       ],
       "defaultPreInstall": null,
-      "defaultPostInstall": null,
-      "defaultPostUninstall": null
+      "defaultPostInstall": {
+        "executable": "files/Resident Access HD/amm-post-install.ps1",
+        "needsAdmin": false,
+        "failureFatal": true,
+        "what": "Runs Resident Access HD\u0027s own setup with this game folder, so the controller add-on knows where the mod is and the mod starts with the game.",
+        "why": "The add-on finds the mod through a file holding the mod folder\u0027s full path on this computer, which a file copy cannot know in advance.",
+        "modifies": "Writes ResidentAccessHD.txt and keeps any older copy as ResidentAccessHD.txt.before-manager in the game folder; writes install.json in the Resident Access HD folder.",
+        "installToGameFolder": false,
+        "runOnUpdate": true,
+        "runFromGameFolder": false
+      },
+      "defaultPostUninstall": {
+        "executable": "files/Resident Access HD/amm-post-uninstall.ps1",
+        "needsAdmin": false,
+        "failureFatal": false,
+        "what": "Removes ResidentAccessHD.txt (or puts back the one from before) and the Resident Access HD folder\u0027s leftovers, such as its log and settings.",
+        "why": "These files are made after installing, so the manager\u0027s own uninstall does not know about them.",
+        "modifies": "ResidentAccessHD.txt and the Resident Access HD folder in the game folder.",
+        "installToGameFolder": false,
+        "runOnUpdate": false,
+        "runFromGameFolder": false
+      }
     },
     {
       "gameId": "resident-evil-0-hd-remaster",
@@ -53,8 +73,28 @@
         "en"
       ],
       "defaultPreInstall": null,
-      "defaultPostInstall": null,
-      "defaultPostUninstall": null
+      "defaultPostInstall": {
+        "executable": "files/Resident Access 0/amm-post-install.ps1",
+        "needsAdmin": false,
+        "failureFatal": true,
+        "what": "Runs Resident Access 0\u0027s own setup with this game folder, so the controller add-on knows where the mod is and the mod starts with the game.",
+        "why": "The add-on finds the mod through a file holding the mod folder\u0027s full path on this computer, which a file copy cannot know in advance.",
+        "modifies": "Writes ResidentAccess0.txt and keeps any older copy as ResidentAccess0.txt.before-manager in the game folder; writes install.json in the Resident Access 0 folder.",
+        "installToGameFolder": false,
+        "runOnUpdate": true,
+        "runFromGameFolder": false
+      },
+      "defaultPostUninstall": {
+        "executable": "files/Resident Access 0/amm-post-uninstall.ps1",
+        "needsAdmin": false,
+        "failureFatal": false,
+        "what": "Removes ResidentAccess0.txt (or puts back the one from before) and the Resident Access 0 folder\u0027s leftovers, such as its log and settings.",
+        "why": "These files are made after installing, so the manager\u0027s own uninstall does not know about them.",
+        "modifies": "ResidentAccess0.txt and the Resident Access 0 folder in the game folder.",
+        "installToGameFolder": false,
+        "runOnUpdate": false,
+        "runFromGameFolder": false
+      }
     },
     {
       "gameId": "dragon-quest-ix-pc-port",
@@ -85,7 +125,17 @@
         "en"
       ],
       "defaultPreInstall": null,
-      "defaultPostInstall": null,
+      "defaultPostInstall": {
+        "executable": "files/DQ9 Access/amm-post-install.ps1",
+        "needsAdmin": false,
+        "failureFatal": true,
+        "what": "Runs Dragon Quest 9 Access\u0027s own installer: adds the mod\u0027s part of the game\u0027s code to your DQIX Enhanced folder, builds the game again with BUILD.bat (a few minutes), and copies the mod to Documents\\DQ9 access.",
+        "why": "The mod has to be built into the game\u0027s code; copying files is not enough.",
+        "modifies": "The game\u0027s source in this folder (a code patch), game\\dqix.exe and game\\dqixcore.dll (the old ones are kept in game\\backup-before-access), and Documents\\DQ9 access. Uninstalling from the manager does not take the mod back out of the game\u0027s code.",
+        "installToGameFolder": false,
+        "runOnUpdate": true,
+        "runFromGameFolder": false
+      },
       "defaultPostUninstall": null
     },
     {
@@ -112,8 +162,28 @@
         "en"
       ],
       "defaultPreInstall": null,
-      "defaultPostInstall": null,
-      "defaultPostUninstall": null
+      "defaultPostInstall": {
+        "executable": "files/Colosseum GOD Access/amm-post-install.ps1",
+        "needsAdmin": false,
+        "failureFatal": true,
+        "what": "Installs Python 3 for this user with winget if it is missing, runs the mod\u0027s own installer, and sets the mod to start by itself whenever the game runs.",
+        "why": "The mod runs on Python from its own folder in Documents and needs a start-up helper; copying files into the game folder cannot do that.",
+        "modifies": "Python 3 (if missing), the pywin32 Python package, Documents\\Colosseum PC Access, and \u0027Colosseum PC Access (auto start).vbs\u0027 in your Windows Startup folder.",
+        "installToGameFolder": false,
+        "runOnUpdate": true,
+        "runFromGameFolder": false
+      },
+      "defaultPostUninstall": {
+        "executable": "files/Colosseum GOD Access/amm-post-uninstall.ps1",
+        "needsAdmin": false,
+        "failureFatal": false,
+        "what": "Stops the mod\u0027s start-by-itself helper and removes it from Windows start-up.",
+        "why": "The helper is set up outside the game folder, so the manager\u0027s own uninstall does not remove it.",
+        "modifies": "\u0027Colosseum PC Access (auto start).vbs\u0027 in your Windows Startup folder. Documents\\Colosseum PC Access is left in place.",
+        "installToGameFolder": false,
+        "runOnUpdate": false,
+        "runFromGameFolder": false
+      }
     },
     {
       "gameId": "snatcher-sega-cd",
@@ -144,7 +214,22 @@
     }
   ],
   "releasesByGameId": {
-    "resident-evil-hd-remaster": [],
+    "resident-evil-hd-remaster": [
+      {
+        "gameId": "resident-evil-hd-remaster",
+        "pluginId": "retrosanity",
+        "version": "1.10",
+        "channel": "stable",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/RetroSanity/accessibility-mods/releases/download/v1.10/Resident-Access-HD-AMM-1.10.zip",
+        "sha256": "2a119c8c959c538ede20b12a1bdfa1a4156c96410f7f9d3ad1d48f94538acded",
+        "changelogUrl": null,
+        "notes": "Resident-Access-HD 1.10 for Accessibility Mod Manager. Built from RetroSanity/Resident-Access-HD v1.10.",
+        "compatibility": null,
+        "patreon": null
+      }
+    ],
     "resident-evil-0-hd-remaster": [],
     "dragon-quest-ix-pc-port": [],
     "pokemon-colosseum-pc-port": [],
