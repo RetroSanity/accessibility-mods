@@ -1,7 +1,7 @@
 {
   "pluginId": "retrosanity",
   "repoVersion": "1",
-  "generatedAt": "2026-12-16T21:38:29.3917768Z",
+  "generatedAt": "2026-12-16T21:38:43.7002158Z",
   "games": [
     {
       "gameId": "resident-evil-hd-remaster",
@@ -345,6 +345,20 @@
         "sha256": "a193b3dd7bf97a59c3957cd1ed2ad948d944fa25848a50bc876186c37e186c3b",
         "changelogUrl": null,
         "notes": "Pokemon-Colosseum-GOD-Access 0.53 for Accessibility Mod Manager. Built from RetroSanity/Pokemon-Colosseum-GOD-Access v0.53.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "pokemon-colosseum-pc-port",
+        "pluginId": "retrosanity",
+        "version": "0.55",
+        "channel": "stable",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/RetroSanity/accessibility-mods/releases/download/v0.55/Pokemon-Colosseum-GOD-Access-AMM-0.55.zip",
+        "sha256": "61042cf603f0a4b86d473579d765acb7cf72fd7ead01d30adec374566eeb4969",
+        "changelogUrl": null,
+        "notes": "Pokemon-Colosseum-GOD-Access 0.55 for Accessibility Mod Manager. Built from RetroSanity/Pokemon-Colosseum-GOD-Access v0.55.",
         "compatibility": null,
         "patreon": null
       }
