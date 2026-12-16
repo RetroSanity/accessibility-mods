@@ -1,7 +1,7 @@
 {
   "pluginId": "retrosanity",
   "repoVersion": "1",
-  "generatedAt": "2026-12-16T21:25:05.6444419Z",
+  "generatedAt": "2026-12-16T21:38:12.4781049Z",
   "games": [
     {
       "gameId": "resident-evil-hd-remaster",
@@ -285,6 +285,20 @@
         "sha256": "8ec73a1d807588d49b9521792cad836b36274eed36c41b9f86db4935fda666c7",
         "changelogUrl": null,
         "notes": "Resident-Access-0 0.46 for Accessibility Mod Manager. Built from RetroSanity/Resident-Access-0 v0.46.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "resident-evil-0-hd-remaster",
+        "pluginId": "retrosanity",
+        "version": "0.47",
+        "channel": "stable",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/RetroSanity/accessibility-mods/releases/download/v0.47/Resident-Access-0-AMM-0.47.zip",
+        "sha256": "464904ebda52d1262e80f2e9c4286bc2dc5b35302d1e634eb39c486bdaf7d00a",
+        "changelogUrl": null,
+        "notes": "Resident-Access-0 0.47 for Accessibility Mod Manager. Built from RetroSanity/Resident-Access-0 v0.47.",
         "compatibility": null,
         "patreon": null
       }
