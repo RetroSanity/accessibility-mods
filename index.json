@@ -1,7 +1,7 @@
 {
   "pluginId": "retrosanity",
   "repoVersion": "1",
-  "generatedAt": "2026-12-13T00:54:35.0974125Z",
+  "generatedAt": "2026-12-16T21:25:05.6444419Z",
   "games": [
     {
       "gameId": "resident-evil-hd-remaster",
@@ -100,7 +100,7 @@
       "gameId": "dragon-quest-ix-pc-port",
       "displayName": "Dragon Quest IX (DQIX Enhanced PC port)",
       "modName": "Dragon Quest 9 Access",
-      "description": "Reads menus, dialogue, shops and battles through your screen reader, lists what is nearby, walks or sails you anywhere, and has a 3D beacon and a story guide. Needs your own DQIX Enhanced PC port.",
+      "description": "Reads menus, dialogue, shops and battles through your screen reader, lists what is nearby, walks or sails you anywhere, and has a 3D beacon and a story guide. Needs your own DQIX Enhanced PC port; the manager finds it in your Documents folder (where its installer puts it), or use Browse for Folder.",
       "steamAppId": null,
       "linuxSteamAppId": null,
       "exeName": "game\\dqix.exe",
@@ -112,7 +112,12 @@
         }
       ],
       "linuxProbeRules": [],
-      "registryProbe": null,
+      "registryProbe": {
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\User Shell Folders",
+        "value": "Personal",
+        "probeSubfolders": true
+      },
       "asciiPathShim": null,
       "dependencies": [],
       "tags": [
@@ -142,14 +147,24 @@
       "gameId": "pokemon-colosseum-pc-port",
       "displayName": "Pokemon Colosseum (PC port)",
       "modName": "Pokemon Colosseum GOD Access",
-      "description": "Reads dialogue, menus and battles through your screen reader, lists people, items and doors nearby, walks you there or leads you with a 3D beacon, and describes story scenes and every area. Needs the PC port set up with the Colosseum Launcher.",
+      "description": "Reads dialogue, menus and battles through your screen reader, lists people, items and doors nearby, walks you there or leads you with a 3D beacon, and describes story scenes and every area. Needs Pokemon Colosseum set up in the Colosseum Launcher; the manager finds the launcher\u0027s folder by itself.",
       "steamAppId": null,
       "linuxSteamAppId": null,
-      "exeName": "colosseum.exe",
+      "exeName": null,
       "linuxExeName": null,
-      "probeRules": [],
+      "probeRules": [
+        {
+          "type": "folderExists",
+          "relativePath": "game.releases"
+        }
+      ],
       "linuxProbeRules": [],
-      "registryProbe": null,
+      "registryProbe": {
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\User Shell Folders",
+        "value": "AppData",
+        "probeSubfolders": true
+      },
       "asciiPathShim": null,
       "dependencies": [],
       "tags": [
@@ -198,7 +213,35 @@
       "linuxProbeRules": [],
       "registryProbe": null,
       "asciiPathShim": null,
-      "dependencies": [],
+      "dependencies": [
+        {
+          "id": "emulator",
+          "type": "system",
+          "targetPlatforms": [
+            "windows"
+          ],
+          "minVersion": null,
+          "check": {
+            "registryKey": null,
+            "registryValue": null,
+            "registryHive": null,
+            "registryView": null,
+            "filePath": null
+          },
+          "fix": {
+            "downloadUrl": "https://github.com/RealAmethyst/BizHawk/releases/download/v1.1/bizhawk-win.zip",
+            "bundledPath": null,
+            "autoInstall": {
+              "kind": "extractApp",
+              "sha256": "f17a5ec6192b5c568858f4a75fd4b22627e229b80d8f3fa3adbf2206ddf11e22"
+            },
+            "xlm": null
+          },
+          "required": true,
+          "isGameInstaller": true,
+          "versionDiscovery": null
+        }
+      ],
       "tags": [
         "screen-reader",
         "controller-support",
