@@ -1,7 +1,7 @@
 {
   "pluginId": "retrosanity",
   "repoVersion": "1",
-  "generatedAt": "2026-12-16T21:38:12.4781049Z",
+  "generatedAt": "2026-12-16T21:38:29.3917768Z",
   "games": [
     {
       "gameId": "resident-evil-hd-remaster",
@@ -315,6 +315,20 @@
         "sha256": "3fbb4c11b629569dd4b1083ee3aa13eb998dbf03b00ea7db32ea42650a96d612",
         "changelogUrl": null,
         "notes": "DQ9-Access 0.59 for Accessibility Mod Manager. Built from RetroSanity/Dragon-quest-9-access v0.59.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "dragon-quest-ix-pc-port",
+        "pluginId": "retrosanity",
+        "version": "0.61",
+        "channel": "stable",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/RetroSanity/accessibility-mods/releases/download/v0.61/DQ9-Access-AMM-0.61.zip",
+        "sha256": "a113706e403c798dca2872e3381b7ebbdf65e24d4534670c695828549ecb5b57",
+        "changelogUrl": null,
+        "notes": "DQ9-Access 0.61 for Accessibility Mod Manager. Built from RetroSanity/Dragon-quest-9-access v0.61.",
         "compatibility": null,
         "patreon": null
       }
