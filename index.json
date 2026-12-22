@@ -1,7 +1,7 @@
 {
   "pluginId": "retrosanity",
   "repoVersion": "1",
-  "generatedAt": "2026-12-16T21:38:43.7002158Z",
+  "generatedAt": "2026-12-22T06:15:20.5335192Z",
   "games": [
     {
       "gameId": "resident-evil-hd-remaster",
@@ -147,7 +147,7 @@
       "gameId": "pokemon-colosseum-pc-port",
       "displayName": "Pokemon Colosseum (PC port)",
       "modName": "Pokemon Colosseum GOD Access",
-      "description": "Reads dialogue, menus and battles through your screen reader, lists people, items and doors nearby, walks you there or leads you with a 3D beacon, and describes story scenes and every area. Needs Pokemon Colosseum set up in the Colosseum Launcher; the manager finds the launcher\u0027s folder by itself.",
+      "description": "Reads dialogue, menus and battles through your screen reader, lists people, items and doors nearby, walks you there or leads you with a 3D beacon, and describes story scenes and every area. Needs Pokemon Colosseum set up in the Colosseum Launcher; the manager finds the launcher\u0027s folder by itself. Start the game from the Colosseum Launcher; the Play button doesn\u0027t work for this game yet. The mod starts by itself when the game runs.",
       "steamAppId": null,
       "linuxSteamAppId": null,
       "exeName": null,
