@@ -1,7 +1,7 @@
 {
   "pluginId": "retrosanity",
   "repoVersion": "1",
-  "generatedAt": "2026-12-24T16:56:41.2078857Z",
+  "generatedAt": "2026-12-24T16:56:55.2475378Z",
   "games": [
     {
       "gameId": "resident-evil-hd-remaster",
@@ -526,7 +526,22 @@
         "patreon": null
       }
     ],
-    "def-jam-fight-for-ny-pc-port": []
+    "def-jam-fight-for-ny-pc-port": [
+      {
+        "gameId": "def-jam-fight-for-ny-pc-port",
+        "pluginId": "retrosanity",
+        "version": "1.3",
+        "channel": "stable",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/RetroSanity/accessibility-mods/releases/download/v1.3/Def-Jam-Access-AMM-1.3.zip",
+        "sha256": "795bbd104d53334569fda42a075f5073565a7a24e7f9011a80884cafa6cbcd74",
+        "changelogUrl": null,
+        "notes": "Def-Jam-Access 1.3 for Accessibility Mod Manager. Built from RetroSanity/Def-Jam-Access v1.3.",
+        "compatibility": null,
+        "patreon": null
+      }
+    ]
   },
   "author": {
     "displayName": "RetroSanity",
