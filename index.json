@@ -1,7 +1,7 @@
 {
   "pluginId": "retrosanity",
   "repoVersion": "1",
-  "generatedAt": "2026-12-24T16:56:12.6231053Z",
+  "generatedAt": "2026-12-24T16:56:26.465921Z",
   "games": [
     {
       "gameId": "resident-evil-hd-remaster",
@@ -492,6 +492,20 @@
         "sha256": "76ea5981ee9661acb6e41598b6768271978866d324afa21906d1aecf817d5f59",
         "changelogUrl": null,
         "notes": "Snatcher-Access 0.39 for Accessibility Mod Manager. Built from RetroSanity/Snatcher-Access v0.39.",
+        "compatibility": null,
+        "patreon": null
+      },
+      {
+        "gameId": "snatcher-sega-cd",
+        "pluginId": "retrosanity",
+        "version": "0.40",
+        "channel": "stable",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/RetroSanity/accessibility-mods/releases/download/v0.40/Snatcher-Access-AMM-0.40.zip",
+        "sha256": "40466c4a043356cc8dc9a26c8ab8526c41e8397ade114a1d853e39e08cc2a75c",
+        "changelogUrl": null,
+        "notes": "Snatcher-Access 0.40 for Accessibility Mod Manager. Built from RetroSanity/Snatcher-Access v0.40.",
         "compatibility": null,
         "patreon": null
       }
