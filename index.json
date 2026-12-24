@@ -1,7 +1,7 @@
 {
   "pluginId": "retrosanity",
   "repoVersion": "1",
-  "generatedAt": "2026-12-24T16:56:26.465921Z",
+  "generatedAt": "2026-12-24T16:56:41.2078857Z",
   "games": [
     {
       "gameId": "resident-evil-hd-remaster",
@@ -510,7 +510,22 @@
         "patreon": null
       }
     ],
-    "thank-goodness-youre-here": [],
+    "thank-goodness-youre-here": [
+      {
+        "gameId": "thank-goodness-youre-here",
+        "pluginId": "retrosanity",
+        "version": "0.10",
+        "channel": "stable",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/RetroSanity/accessibility-mods/releases/download/v0.10/TGYH-Access-AMM-0.10.zip",
+        "sha256": "4f7de7dd845555384f76ed6401c3aec147cccae5eea0a1c8fc69be07dc897c0c",
+        "changelogUrl": null,
+        "notes": "TGYH-Access 0.10 for Accessibility Mod Manager. Built from RetroSanity/Thank-Goodness-Youre-Here-Access v0.10.",
+        "compatibility": null,
+        "patreon": null
+      }
+    ],
     "def-jam-fight-for-ny-pc-port": []
   },
   "author": {
