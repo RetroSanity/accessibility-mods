@@ -1,7 +1,7 @@
 {
   "pluginId": "retrosanity",
   "repoVersion": "1",
-  "generatedAt": "2026-12-22T06:15:20.5335192Z",
+  "generatedAt": "2026-12-24T16:56:12.6231053Z",
   "games": [
     {
       "gameId": "resident-evil-hd-remaster",
@@ -254,6 +254,109 @@
       "defaultPreInstall": null,
       "defaultPostInstall": null,
       "defaultPostUninstall": null
+    },
+    {
+      "gameId": "thank-goodness-youre-here",
+      "displayName": "Thank Goodness You\u0027re Here!",
+      "modName": "Thank Goodness You\u0027re Here Access",
+      "description": "Reads menus, rooms and story goals through your screen reader, audio describes the films, lists exits, people and things nearby, and leads you to any of them with a 3D beep. Installs BepInEx 6, the mod loader it runs in.",
+      "steamAppId": "2366980",
+      "linuxSteamAppId": null,
+      "exeName": "Thank Goodness You\u0027re Here!.exe",
+      "linuxExeName": null,
+      "probeRules": [],
+      "linuxProbeRules": [],
+      "registryProbe": null,
+      "asciiPathShim": null,
+      "dependencies": [],
+      "tags": [
+        "screen-reader",
+        "controller-support",
+        "audio-cues"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": null,
+      "defaultPostInstall": {
+        "executable": "files/TGYH Access/amm-post-install.ps1",
+        "needsAdmin": false,
+        "failureFatal": true,
+        "what": "Runs the mod\u0027s own installer: puts in BepInEx 6, the mod loader the mod runs in (downloaded from BepInEx\u0027s GitHub release and checked), if it is not there, then the mod.",
+        "why": "The mod runs inside BepInEx, which has to be downloaded and set up in the game folder.",
+        "modifies": "Adds BepInEx (the BepInEx and dotnet folders, winhttp.dll, doorstop_config.ini) to the game folder if it is missing, changes two BepInEx settings, and puts the mod in BepInEx\\plugins\\TGYHAccess.",
+        "installToGameFolder": false,
+        "runOnUpdate": true,
+        "runFromGameFolder": false
+      },
+      "defaultPostUninstall": {
+        "executable": "files/TGYH Access/amm-post-uninstall.ps1",
+        "needsAdmin": false,
+        "failureFatal": false,
+        "what": "Takes the mod out of BepInEx\\plugins, and BepInEx too when no other BepInEx mods are left.",
+        "why": "BepInEx and the mod\u0027s plugin folder are set up after installing, so the manager\u0027s own uninstall does not know about them.",
+        "modifies": "BepInEx\\plugins\\TGYHAccess, and BepInEx\u0027s files in the game folder when no other BepInEx mods are there. Your save is not touched.",
+        "installToGameFolder": false,
+        "runOnUpdate": false,
+        "runFromGameFolder": false
+      }
+    },
+    {
+      "gameId": "def-jam-fight-for-ny-pc-port",
+      "displayName": "Def Jam: Fight for NY (Def Jam Recompiled)",
+      "modName": "Def Jam Access",
+      "description": "Reads every menu, audio describes the cutscenes and Blazin\u0027 moves, and tells you what is happening in a fight, with a 3D click that leads you to your opponent. Also puts in a talking Def Jam Recompiled launcher. Needs Def Jam Recompiled, the PC port, installed in its usual place and set up from your own copy of the game.",
+      "steamAppId": null,
+      "linuxSteamAppId": null,
+      "exeName": "DefJamRecompiled\\DefJamRecompiled.exe",
+      "linuxExeName": null,
+      "probeRules": [
+        {
+          "type": "folderExists",
+          "relativePath": "DefJamRecompiled\\game"
+        }
+      ],
+      "linuxProbeRules": [],
+      "registryProbe": {
+        "hive": "HKCU",
+        "key": "Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\User Shell Folders",
+        "value": "Local AppData",
+        "probeSubfolders": true
+      },
+      "asciiPathShim": null,
+      "dependencies": [],
+      "tags": [
+        "screen-reader",
+        "controller-support",
+        "audio-cues",
+        "completable"
+      ],
+      "languages": [
+        "en"
+      ],
+      "defaultPreInstall": null,
+      "defaultPostInstall": {
+        "executable": "files/DefJamRecompiled/Def Jam Access/amm-post-install.ps1",
+        "needsAdmin": false,
+        "failureFatal": true,
+        "what": "Runs the mod\u0027s own installer: puts the newest Def Jam Access into every copy of the game Def Jam Recompiled has built, and the talking Def Jam Recompiled launcher in place of the port\u0027s own one.",
+        "why": "The port builds the game into its own folders, and the talking launcher has to match the port\u0027s version.",
+        "modifies": "xinput1_4.dll and an access folder beside each defjam_recomp.exe under DefJamRecompiled\\game; DefJamRecompiled.exe is replaced by the talking launcher, with the official one kept beside it as DefJamRecompiled-\u003Cversion\u003E-windows-x64.exe.",
+        "installToGameFolder": false,
+        "runOnUpdate": true,
+        "runFromGameFolder": false
+      },
+      "defaultPostUninstall": {
+        "executable": "files/DefJamRecompiled/Def Jam Access/amm-post-uninstall.ps1",
+        "needsAdmin": false,
+        "failureFatal": false,
+        "what": "Runs the mod\u0027s own uninstaller: takes the mod out of every copy of the game and puts the port\u0027s own launcher back.",
+        "why": "The mod is put into the port\u0027s game folders after installing, so the manager\u0027s own uninstall does not know about them.",
+        "modifies": "xinput1_4.dll and the access folder in each copy of the game, and DefJamRecompiled.exe (the official launcher goes back). Your saves are not touched.",
+        "installToGameFolder": false,
+        "runOnUpdate": false,
+        "runFromGameFolder": false
+      }
     }
   ],
   "releasesByGameId": {
@@ -331,6 +434,20 @@
         "notes": "DQ9-Access 0.61 for Accessibility Mod Manager. Built from RetroSanity/Dragon-quest-9-access v0.61.",
         "compatibility": null,
         "patreon": null
+      },
+      {
+        "gameId": "dragon-quest-ix-pc-port",
+        "pluginId": "retrosanity",
+        "version": "0.63",
+        "channel": "stable",
+        "targetPlatform": "windows",
+        "linuxPackage": null,
+        "packageUrl": "https://github.com/RetroSanity/accessibility-mods/releases/download/v0.63/DQ9-Access-AMM-0.63.zip",
+        "sha256": "cfc4dd82d9b05939a6c47c08692fd721c23d29fd87bb01fcb114c4350d03c41b",
+        "changelogUrl": null,
+        "notes": "DQ9-Access 0.63 for Accessibility Mod Manager. Built from RetroSanity/Dragon-quest-9-access v0.63.",
+        "compatibility": null,
+        "patreon": null
       }
     ],
     "pokemon-colosseum-pc-port": [
@@ -378,7 +495,9 @@
         "compatibility": null,
         "patreon": null
       }
-    ]
+    ],
+    "thank-goodness-youre-here": [],
+    "def-jam-fight-for-ny-pc-port": []
   },
   "author": {
     "displayName": "RetroSanity",
